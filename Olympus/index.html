@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="theme-color" content="#2D5016">
+    <title>Olympus Trading Inc - WPC Composite Products</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <a href="#home" class="logo-link">
+                        <img src="images/logo/olympus-logo.png" alt="Olympus Trading Inc Logo" class="logo-img" onload="this.classList.add('loaded');" onerror="this.style.display='none';">
+                        <h1 class="logo-text">Olympus Trading Inc</h1>
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#accessories">Accessories</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-image-container">
+            <img src="images/hero/hero-house.jpg" alt="Modern home with WPC composite siding" class="hero-image">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h2 class="hero-title">Welcome to Olympus Trading Inc</h2>
+            <p class="hero-subtitle">Premium WPC Composite Products for Your Home</p>
+            <a href="#products" class="btn-primary">Explore Products</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <h2 class="section-title">Our Products</h2>
+            <div class="products-grid">
+                <!-- Siding WPC Composite -->
+                <div class="product-category">
+                    <div class="category-header">
+                        <h3>Siding WPC Composite</h3>
+                        <p>Durable and eco-friendly composite siding solutions</p>
+                    </div>
+                    
+                    <!-- Fluted Siding -->
+                    <div class="product-subsection" data-product="fluted-siding">
+                        <h4>Fluted Siding</h4>
+                        <div class="product-display">
+                            <div class="product-images-container">
+                                <div class="image-gallery" id="fluted-siding-gallery">
+                                    <div class="placeholder-message">Select a color to view images</div>
+                                </div>
+                            </div>
+                            <div class="product-details">
+                                <h5>View Options</h5>
+                                <p class="color-selector-note">Select a color to view different product colors</p>
+                                <div class="view-selector">
+                                    <div class="color-selector" data-product="fluted-siding">
+                                        <div class="color-option" data-color="black" data-product="fluted-siding" style="background-color: #000000;" title="Black"></div>
+                                        <div class="color-option" data-color="teak" data-product="fluted-siding" style="background-color: #B8860B;" title="Teak"></div>
+                                        <div class="color-option" data-color="ipe" data-product="fluted-siding" style="background-color: #654321;" title="IPE"></div>
+                                        <div class="color-option" data-color="charcoal" data-product="fluted-siding" style="background-color: #36454F;" title="Charcoal"></div>
+                                    </div>
+                                    <button class="projects-btn" data-product="fluted-siding" title="View Projects">
+                                        <span class="btn-icon">📸</span>
+                                        <span class="btn-text">Projects</span>
+                                    </button>
+                                </div>
+                                <p class="selected-color">Selected: <span class="color-name">None</span></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Flat Siding -->
+                    <div class="product-subsection" data-product="flat-siding">
+                        <h4>Flat Siding</h4>
+                        <div class="product-display">
+                            <div class="product-images-container">
+                                <div class="image-gallery" id="flat-siding-gallery">
+                                    <div class="placeholder-message">Select a color to view images</div>
+                                </div>
+                            </div>
+                            <div class="product-details">
+                                <h5>View Options</h5>
+                                <p class="color-selector-note">Select a color to view different product colors</p>
+                                <div class="view-selector">
+                                    <div class="color-selector" data-product="flat-siding">
+                                        <div class="color-option" data-color="coffee" data-product="flat-siding" style="background-color: #6F4E37;" title="Coffee"></div>
+                                        <div class="color-option" data-color="gray" data-product="flat-siding" style="background-color: #808080;" title="Gray"></div>
+                                        <div class="color-option" data-color="ipe" data-product="flat-siding" style="background-color: #654321;" title="IPE"></div>
+                                        <div class="color-option" data-color="teak" data-product="flat-siding" style="background-color: #B8860B;" title="Teak"></div>
+                                        <div class="color-option" data-color="charcoal" data-product="flat-siding" style="background-color: #36454F;" title="Charcoal"></div>
+                                    </div>
+                                    <button class="projects-btn" data-product="flat-siding" title="View Projects">
+                                        <span class="btn-icon">📸</span>
+                                        <span class="btn-text">Projects</span>
+                                    </button>
+                                </div>
+                                <p class="selected-color">Selected: <span class="color-name">None</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Decking WPC Wood Composite -->
+                <div class="product-category">
+                    <div class="category-header">
+                        <h3>Decking WPC Wood Composite</h3>
+                        <p>Premium composite decking for outdoor living spaces</p>
+                    </div>
+                    <div class="product-subsection" data-product="decking">
+                        <div class="product-display">
+                            <div class="product-images-container">
+                                <div class="image-gallery" id="decking-gallery">
+                                    <div class="placeholder-message">Select a color to view images</div>
+                                </div>
+                            </div>
+                            <div class="product-details">
+                                <h5>View Options</h5>
+                                <p class="color-selector-note">Select a color to view different product colors</p>
+                                <div class="view-selector">
+                                    <div class="color-selector" data-product="decking">
+                                        <div class="color-option" data-color="charcoal" data-product="decking" style="background-color: #36454F;" title="Charcoal"></div>
+                                        <div class="color-option" data-color="gray" data-product="decking" style="background-color: #808080;" title="Gray"></div>
+                                        <div class="color-option" data-color="coffee" data-product="decking" style="background-color: #6F4E37;" title="Coffee"></div>
+                                        <div class="color-option" data-color="ipe" data-product="decking" style="background-color: #654321;" title="IPE"></div>
+                                    </div>
+                                    <button class="projects-btn" data-product="decking" title="View Projects">
+                                        <span class="btn-icon">📸</span>
+                                        <span class="btn-text">Projects</span>
+                                    </button>
+                                </div>
+                                <p class="selected-color">Selected: <span class="color-name">None</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accessories Section -->
+    <section id="accessories" class="accessories-section">
+        <div class="container">
+            <h2 class="section-title">Installation Accessories</h2>
+            <p class="section-subtitle">Complete your project with our quality installation accessories</p>
+            <div class="accessories-grid">
+                <div class="accessory-category" data-accessory="screws">
+                    <div class="accessory-header">
+                        <h3>Screws</h3>
+                        <p>High-quality screws for secure installation</p>
+                    </div>
+                    <div class="accessory-images-container">
+                        <div class="image-gallery" id="screws-gallery">
+                            <div class="placeholder-message">Upload images named image1.jpg, image2.jpg, etc.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accessory-category" data-accessory="trim">
+                    <div class="accessory-header">
+                        <h3>Trim / F trim / Starting Trim</h3>
+                        <p>Professional trim pieces for finishing touches</p>
+                    </div>
+                    <div class="accessory-images-container">
+                        <div class="image-gallery" id="trim-gallery">
+                            <div class="placeholder-message">Upload images named image1.jpg, image2.jpg, etc.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accessory-category" data-accessory="l-shape-corner">
+                    <div class="accessory-header">
+                        <h3>L-Shape Corner</h3>
+                        <p>Perfect corners for seamless installation</p>
+                    </div>
+                    <div class="accessory-images-container">
+                        <div class="image-gallery" id="l-shape-corner-gallery">
+                            <div class="placeholder-message">Upload images named image1.jpg, image2.jpg, etc.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accessory-category" data-accessory="outside-corner">
+                    <div class="accessory-header">
+                        <h3>Outside Corner</h3>
+                        <p>Durable outside corners for exterior applications</p>
+                    </div>
+                    <div class="accessory-images-container">
+                        <div class="image-gallery" id="outside-corner-gallery">
+                            <div class="placeholder-message">Upload images named image1.jpg, image2.jpg, etc.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accessory-category" data-accessory="clips">
+                    <div class="accessory-header">
+                        <h3>Clips</h3>
+                        <p>Essential clips for attaching decking and siding boards</p>
+                    </div>
+                    <div class="accessory-images-container">
+                        <div class="image-gallery" id="clips-gallery">
+                            <div class="placeholder-message">Upload images named image1.jpg, image2.jpg, etc.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <div class="about-content">
+                <div class="about-intro">
+                    <h3>Olympus Trading Inc</h3>
+                    <p>Olympus Trading Inc has been proudly serving customers since 2019, bringing 7 years of expertise in WPC composite products. We provide all WPC decking, wall panels, fences, and installation accessories. Canadian local customers can enjoy more discounts when purchasing products from Olympus.</p>
+                    <p>All Olympus products comply with Canadian local product quality certification and EU certification CE. As an environmentally friendly product, WPC products are the best alternative to wood products. Olympus hopes to shoulder social responsibility, reduce wood consumption, and protect our environment. And provide customers with the highest quality products.</p>
+                    <p><strong>15-Year Manufacturer Warranty:</strong> All our WPC composite products come with a comprehensive 15-year warranty directly from the manufacturer, giving you peace of mind and confidence in your investment.</p>
+                    <p><strong>Professional Installation Services:</strong> Need help with installation? We can refer you to trusted, experienced installation professionals who specialize in WPC composite products. Our network of qualified installers ensures your project is completed to the highest standards. Both our decking and siding products attach to each other through clips, which we also sell. We also offer screws, trim pieces, L-shape corners, and outside corners to complete your installation project.</p>
+                </div>
+                
+                <div class="welcome-section">
+                    <h3>WELCOME TO OLYMPUS TRADING INC</h3>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">🌱</div>
+                            <h4>Eco-friendly</h4>
+                            <p>Wood Plastic Composite boards are very Eco-friendly. Made from an innovative blend of 95% recycled wood and plastic. Creating an environmentally and socially responsible living space to improve our quality of life.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">⏳</div>
+                            <h4>Long Life</h4>
+                            <p>Wood Plastic Composite Board will last a lifetime with no splintering, splitting, fading, peeling, cracking or flaking, Will not require any special cleaning or treatment, And will maintain its original look over a lifetime.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">🛡️</div>
+                            <h4>Anti Slip</h4>
+                            <p>Tough Wood Plastic Composite is designed to be anti-slip whatever the weather, wet or dry! Unlike softwood or hardwood decking planks that become extremely slippery in wet weather, tough deck boards stay anti-slip year round.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">✅</div>
+                            <h4>15-Year Warranty</h4>
+                            <p>All our WPC composite products are backed by a comprehensive 15-year manufacturer warranty, ensuring your investment is protected and giving you confidence in the quality and durability of our products.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="decking-intro">
+                    <h3>Olympus WPC Decking</h3>
+                    <p>We provide our customers with quality products and services, and wood-plastic material will be the best solution for replacing wood.</p>
+                    <p><strong>Professional Installation:</strong> Our decking and siding boards attach securely to each other using clips, which we also provide. This ensures a professional, seamless installation every time. If you prefer professional installation, we can connect you with trusted installation experts in your area.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h4>Owner</h4>
+                        <p>Majid</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Office Address</h4>
+                        <p>57 GLEN CAMERON RD. Unit # 5<br>L3T 1P3 THORNHILL, ON<br>Canada</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Phone</h4>
+                        <p><a href="tel:+19057091234">+1 (905) 709 - 1234</a></p>
+                        <p><a href="tel:+14166718814">+1 (416) 671 - 8814</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Email</h4>
+                        <p><a href="mailto:olympustradingca@gmail.com">olympustradingca@gmail.com</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <img src="images/logo/olympus-logo.png" alt="Olympus Trading Inc Logo" class="footer-logo" onerror="this.style.display='none';">
+                <p>&copy; 2024 Olympus Trading Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox for full-size images -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous image">‹</button>
+        <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next image">›</button>
+        <img id="lightbox-image" src="" alt="">
+    </div>
+
+    <script src="product-images.js"></script>
+    <script src="projects-images.js"></script>
+    <script src="accessories-images.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
